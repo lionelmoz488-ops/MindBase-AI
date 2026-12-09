@@ -1,3 +1,16 @@
 spring:
   application:
     name: backend
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://192.168.150.129:3306/mindbase_ai
+    username: mindbase
+    password: ${MYSQL_PASSWORD}
+
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 1
+
+server:
+  port: 8080
